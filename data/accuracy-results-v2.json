@@ -1,0 +1,72 @@
+{
+  "runDate": "2026-12-14T11:32:03.443Z",
+  "overallAccuracy": 100,
+  "totalMatched": 6,
+  "totalExpected": 6,
+  "cases": [
+    {
+      "id": "T01",
+      "message": "We need a five-page website: Home, Menu, About, Gallery and Contact. Our logo is attached.",
+      "error": null,
+      "matchedCount": 6,
+      "expectedCount": 6,
+      "accuracy": 100,
+      "items": [
+        {
+          "topic": "five pages (Home, Menu, About, Gallery, Contact)",
+          "expectedStatus": "confirmed",
+          "actualStatus": "confirmed",
+          "actualLabel": "pages: Create a five-page website with pages: Home, Menu, About, Gallery, Contact",
+          "matched": true
+        },
+        {
+          "topic": "logo provided",
+          "expectedStatus": "confirmed",
+          "actualStatus": "confirmed",
+          "actualLabel": "design: Include the attached logo",
+          "matched": true
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": "missing",
+          "actualLabel": "deadline: What is your desired launch date?",
+          "matched": true
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": "missing",
+          "actualLabel": "budget: What is your budget for this project?",
+          "matched": true
+        },
+        {
+          "topic": "who writes content",
+          "expectedStatus": "missing",
+          "actualStatus": "missing",
+          "actualLabel": "content: Will you provide the content for the pages, or do you need content creation services?",
+          "matched": true
+        },
+        {
+          "topic": "hosting/domain",
+          "expectedStatus": "missing",
+          "actualStatus": "missing",
+          "actualLabel": "hosting and domain: Do you already have a domain and hosting, or would you like us to set them up?",
+          "matched": true
+        }
+      ],
+      "extraItems": [
+        {
+          "id": "m1",
+          "label": "payment methods: What payment methods would you like to accept on the website?",
+          "status": "missing"
+        },
+        {
+          "id": "m6",
+          "label": "visual references: Do you have any visual references or design preferences for the website?",
+          "status": "missing"
+        }
+      ]
+    }
+  ]
+}

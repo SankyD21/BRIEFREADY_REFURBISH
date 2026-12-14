@@ -1,0 +1,606 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — BriefReady</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-teal': '#0F766E',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#115E59',
+        'primary-container': '#F0FDFA',
+        'on-primary-container': '#0F766E',
+        'background': '#F8FAFC',
+        'on-background': '#334155',
+        'surface': '#FFFFFF',
+        'on-surface': '#334155',
+        'on-surface-strong': '#0F172A',
+        'on-surface-muted': '#475569',
+        'surface-elevated': '#F0FDFA',
+        'on-surface-elevated': '#0F172A',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'dark-bg': '#0B1220',
+        'on-dark-bg': '#CBD5E1',
+        'dark-surface': '#131C31',
+        'on-dark-surface': '#CBD5E1',
+        'dark-heading': '#FFFFFF',
+        'dark-outline': '#1E293B',
+        'dark-accent': '#14B8A6',
+        'on-dark-accent': '#0B1220',
+        'dark-accent-hover': '#2DD4BF',
+        'footer-bg': '#0B1220',
+        'on-footer-bg': '#CBD5E1',
+        'status-confirmed': '#15803D',
+        'on-status-confirmed': '#FFFFFF',
+        'status-confirmed-surface': '#DCFCE7',
+        'on-status-confirmed-surface': '#15803D',
+        'status-unclear': '#B45309',
+        'on-status-unclear': '#FFFFFF',
+        'status-unclear-surface': '#FEF3C7',
+        'on-status-unclear-surface': '#B45309',
+        'status-missing': '#1D4ED8',
+        'on-status-missing': '#FFFFFF',
+        'status-missing-surface': '#DBEAFE',
+        'on-status-missing-surface': '#1D4ED8',
+        'dark-status-confirmed': '#4ADE80',
+        'dark-status-confirmed-surface': '#0A2E1F',
+        'dark-status-unclear': '#FBBF24',
+        'dark-status-unclear-surface': '#2D1F08',
+        'dark-status-missing': '#60A5FA',
+        'dark-status-missing-surface': '#0F2347',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section': '64px',
+        'page-margin': '24px',
+        'container-max': '1152px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.48px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.32px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .hero-glow-dark {
+      background:
+        radial-gradient(ellipse 75% 60% at 20% 15%, rgba(20, 184, 166, 0.20), transparent 60%),
+        radial-gradient(ellipse 65% 55% at 82% 20%, rgba(99, 102, 241, 0.16), transparent 60%);
+    }
+    .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(ellipse 85% 75% at 50% 35%, #000 40%, transparent 100%);
+    }
+    .cta-glow {
+      box-shadow: 0 10px 28px -6px rgba(20, 184, 166, 0.45);
+    }
+    .card-shadow {
+      box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+    }
+    .dark-card-shadow {
+      box-shadow: 0 20px 48px -12px rgba(2, 6, 23, 0.75), 0 0 0 1px rgba(30, 41, 59, 0.8);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- DARK STICKY NAVBAR -->
+    <header class="sticky top-0 z-30 bg-dark-bg border-b border-dark-outline">
+      <div class="max-w-container-max mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="inline-flex items-center font-display text-title-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent rounded-sm">
+          <span data-design-text-token="title-lg" class="text-dark-heading">Brief</span><span data-design-text-token="title-lg" class="text-dark-accent">Ready</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-xl">
+          <a href="#home" aria-current="page" class="font-label text-label-lg text-dark-accent transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#analyse" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Analyse</span>
+          </a>
+          <a href="#how-it-works" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">How it works</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="flex-1">
+      <!-- 1. DARK HERO (deep navy #0B1220 with architectural grid + teal-to-indigo radial glow) -->
+      <section class="relative overflow-hidden bg-dark-bg">
+        <div class="pointer-events-none absolute inset-0 hero-grid" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 hero-glow-dark" aria-hidden="true"></div>
+        <div class="relative max-w-container-max mx-auto px-page-margin py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left Column -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+              <span class="inline-flex items-center gap-gutter-sm rounded-full border border-dark-outline bg-dark-surface px-gutter-md py-gutter-xs text-dark-accent">
+                <span class="h-2 w-2 rounded-full bg-dark-accent" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm" class="text-label-sm">Clarity Before Development</span>
+              </span>
+
+              <div class="flex flex-col gap-gutter-md">
+                <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-heading text-balance">
+                  BriefReady
+                </h1>
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-accent text-balance">
+                  Turn vague client messages into verified project briefs.
+                </p>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-dark-bg max-w-prose text-pretty">
+                  AI-Powered Project Brief Analysis and Clarification System
+                </p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <a href="#analyse" data-component-id="button-hero-primary-dark" data-component-type="button" data-component-variant="hero-primary-dark" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-dark-accent px-gutter-xl py-gutter-md text-on-dark-accent cta-glow transition-all duration-state-change ease-state-change hover:bg-dark-accent-hover hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark-bg">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Try the analyser</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="#how-it-works" data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary-dark" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-dark-surface border border-dark-outline px-gutter-lg py-gutter-md text-dark-heading transition-colors duration-state-change ease-state-change hover:border-dark-accent hover:text-dark-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark-bg">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">schema</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">How it works</span>
+                </a>
+              </div>
+
+              <!-- Factual capability strip -->
+              <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm border-t border-dark-outline w-full">
+                <span class="inline-flex items-center gap-gutter-xs text-on-dark-bg">
+                  <span class="material-symbols-outlined text-dark-accent text-body-lg" aria-hidden="true">verified_user</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Quote-verified</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs text-on-dark-bg">
+                  <span class="material-symbols-outlined text-dark-accent text-body-lg" aria-hidden="true">rule</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Three clarity levels</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs text-on-dark-bg">
+                  <span class="material-symbols-outlined text-dark-accent text-body-lg" aria-hidden="true">edit_note</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Drafts for human review</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Right Column: Interactive Before -> After Brief Transformation Showcase -->
+            <div class="lg:col-span-6">
+              <article data-component-id="card-elevated-dark" data-component-type="card" data-component-variant="elevated-dark" class="rounded-2xl bg-dark-surface border border-dark-outline p-card-padding dark-card-shadow flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-md border-b border-dark-outline pb-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-dark-accent text-title-lg" aria-hidden="true">auto_awesome</span>
+                    <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-heading">
+                      Brief preview
+                    </h2>
+                  </div>
+                  <span data-design-text-token="label-sm" class="text-label-sm text-dark-accent">
+                    Sample classification
+                  </span>
+                </header>
+
+                <!-- Raw Client Message Input Strip -->
+                <div class="rounded-xl border border-dark-outline bg-dark-bg p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-sm" class="text-label-sm text-on-dark-bg">Incoming client message</span>
+                    <span data-design-text-token="label-sm" class="text-label-sm text-dark-accent">Click a card below</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">
+                    &#34;Hi, build a <mark id="hero-quote-unclear" class="rounded bg-dark-status-unclear-surface px-gutter-xs text-dark-status-unclear font-bold transition-all duration-state-change">modern website</mark> for my bakery. Need it ASAP. <mark id="hero-quote-confirmed" class="rounded bg-dark-status-confirmed-surface px-gutter-xs text-dark-status-confirmed font-bold transition-all duration-state-change">Logo is attached</mark>.&#34;
+                  </p>
+                </div>
+
+                <!-- Classification Output Cards -->
+                <div class="flex flex-col gap-gutter-sm">
+                  <!-- Confirmed -->
+                  <button type="button" data-hero-target="confirmed" class="hero-preview-item text-left rounded-xl border border-dark-outline bg-dark-bg p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-dark-status-confirmed/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+                    <div class="flex items-center justify-between gap-gutter-sm w-full">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-dark-status-confirmed-surface px-gutter-sm py-gutter-xs text-dark-status-confirmed">
+                        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Confirmed</span>
+                      </span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">&#34;Logo is attached&#34;</span>
+                    </div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-dark-heading">
+                      The client supplies their logo
+                    </p>
+                  </button>
+
+                  <!-- Unclear -->
+                  <button type="button" data-hero-target="unclear" class="hero-preview-item text-left rounded-xl border border-dark-status-unclear/50 bg-dark-bg p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-dark-status-unclear focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+                    <div class="flex items-center justify-between gap-gutter-sm w-full">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-dark-status-unclear-surface px-gutter-sm py-gutter-xs text-dark-status-unclear">
+                        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">help</span>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Unclear</span>
+                      </span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">&#34;modern website&#34;</span>
+                    </div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-dark-heading">
+                      Which style or reference site?
+                    </p>
+                  </button>
+
+                  <!-- Missing -->
+                  <button type="button" data-hero-target="missing" class="hero-preview-item text-left rounded-xl border border-dark-outline bg-dark-bg p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-dark-status-missing/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+                    <div class="flex items-center justify-between gap-gutter-sm w-full">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-dark-status-missing-surface px-gutter-sm py-gutter-xs text-dark-status-missing">
+                        <svg class="h-4 w-4 shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                          <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle>
+                        </svg>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Missing</span>
+                      </span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">Not mentioned anywhere</span>
+                    </div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-dark-heading">
+                      Do customers need to pay online?
+                    </p>
+                  </button>
+                </div>
+
+                <!-- Preview Footer Status Bar -->
+                <footer class="flex flex-wrap items-center justify-between gap-gutter-sm border-t border-dark-outline pt-gutter-md">
+                  <span data-design-text-token="label-sm" class="text-label-sm text-on-dark-bg">
+                    1 Confirmed · 1 Unclear · 1 Missing
+                  </span>
+                  <span id="hero-preview-status" data-design-text-token="label-sm" class="text-label-sm text-dark-accent">
+                    Quote verified in source
+                  </span>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Smooth Dark-to-Light Gradient Transition -->
+      <div class="h-10 bg-gradient-to-b from-dark-bg to-background" aria-hidden="true"></div>
+
+      <!-- 2. THE PROBLEM (LIGHT area #F8FAFC) -->
+      <section class="bg-background">
+        <div class="max-w-container-max mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <div class="max-w-prose flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface-strong text-balance">
+              The problem
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              Client requests sound clear but leave every important decision open. Work starts on guesses, and the guesses become disputes.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <header class="flex items-center gap-gutter-sm border-b border-outline pb-gutter-md">
+                <span class="material-symbols-outlined text-status-unclear text-title-lg" aria-hidden="true">chat_bubble_outline</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-strong">
+                  What the client says
+                </h3>
+              </header>
+              <ul class="flex flex-col gap-gutter-md font-body text-body-md text-on-surface">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-status-unclear text-body-lg shrink-0" aria-hidden="true">help</span>
+                  <span>&#34;Build a modern website&#34;</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-status-unclear text-body-lg shrink-0" aria-hidden="true">help</span>
+                  <span>&#34;Make it simple and user-friendly&#34;</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-status-unclear text-body-lg shrink-0" aria-hidden="true">help</span>
+                  <span>&#34;Complete it ASAP&#34;</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-status-unclear text-body-lg shrink-0" aria-hidden="true">help</span>
+                  <span>&#34;Include all necessary features&#34;</span>
+                </li>
+              </ul>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <header class="flex items-center gap-gutter-sm border-b border-outline pb-gutter-md">
+                <svg class="h-5 w-5 text-status-missing shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle>
+                </svg>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-strong">
+                  What is still missing
+                </h3>
+              </header>
+              <ul class="flex flex-col gap-gutter-md font-body text-body-md text-on-surface">
+                <li class="flex items-start gap-gutter-sm">
+                  <svg class="h-5 w-5 text-status-missing shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle>
+                  </svg>
+                  <span>Number of pages</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <svg class="h-5 w-5 text-status-missing shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle>
+                  </svg>
+                  <span>Required features</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <svg class="h-5 w-5 text-status-missing shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle>
+                  </svg>
+                  <span>Content responsibilities</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <svg class="h-5 w-5 text-status-missing shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle>
+                  </svg>
+                  <span>Real deadline</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <svg class="h-5 w-5 text-status-missing shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle>
+                  </svg>
+                  <span>Definition of done</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. HOW IT WORKS (LIGHT area #F8FAFC) -->
+      <section id="how-it-works" class="bg-background border-t border-outline">
+        <div class="max-w-container-max mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-gutter-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface-strong">
+              How it works
+            </h2>
+            <a href="#how-it-works-detail" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-primary hover:text-primary-hover transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">See the full workflow</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+            <article class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col items-start gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">content_paste</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Paste request</span>
+            </article>
+
+            <article class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col items-start gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">manage_search</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">AI analysis</span>
+            </article>
+
+            <article class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col items-start gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">category</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Classify requirements</span>
+            </article>
+
+            <article class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col items-start gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">format_quote</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Verify quotes</span>
+            </article>
+
+            <article class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col items-start gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">description</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Generate brief</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. THREE LEVELS (LIGHT area #F8FAFC) -->
+      <section class="bg-background border-t border-outline">
+        <div class="max-w-container-max mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <div class="max-w-prose flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface-strong text-balance">
+              Three levels
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              Every requirement is sorted into exactly one level, so you can see what is safe to build on and what needs a question first.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col justify-between gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex self-start items-center gap-gutter-xs rounded-full bg-status-confirmed-surface px-gutter-sm py-gutter-xs text-status-confirmed">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="label-sm" class="text-label-sm">Confirmed</span>
+                </span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                  Explicitly stated in the request, backed by a quoted phrase.
+                </p>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted border-t border-outline pt-gutter-md">
+                Example quote: &#34;Logo is attached&#34;
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col justify-between gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex self-start items-center gap-gutter-xs rounded-full bg-status-unclear-surface px-gutter-sm py-gutter-xs text-status-unclear">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">help</span>
+                  <span data-design-text-token="label-sm" class="text-label-sm">Unclear</span>
+                </span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                  Mentioned, but too vague to build or price from.
+                </p>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted border-t border-outline pt-gutter-md">
+                Example quote: &#34;modern website&#34;
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col justify-between gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex flex-col gap-gutter-md">
+                <span class="inline-flex self-start items-center gap-gutter-xs rounded-full bg-status-missing-surface px-gutter-sm py-gutter-xs text-status-missing">
+                  <svg class="h-4 w-4 shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle>
+                  </svg>
+                  <span data-design-text-token="label-sm" class="text-label-sm">Missing</span>
+                </span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                  An important decision that has not been settled yet.
+                </p>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted border-t border-outline pt-gutter-md">
+                Example: &#34;Do customers need to pay online?&#34;
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Smooth Light-to-Dark Gradient Transition -->
+      <div class="h-10 bg-gradient-to-b from-background to-dark-bg" aria-hidden="true"></div>
+
+      <!-- 5. DARK PRINCIPLE BANNER -->
+      <section class="bg-dark-bg border-b border-dark-outline">
+        <div class="max-w-container-max mx-auto px-page-margin py-gutter-xl flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-lg">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-heading text-balance">
+            Never silently turn an assumption into a fact.
+          </h2>
+          <a href="#how-it-works" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-dark-accent hover:text-dark-accent-hover transition-colors duration-state-change shrink-0">
+            <span data-design-text-token="label-lg">See how BriefReady enforces it</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 6. DARK FINAL CALL TO ACTION -->
+      <section id="analyse" class="bg-dark-bg">
+        <div class="max-w-container-max mx-auto px-page-margin py-section">
+          <div class="rounded-2xl bg-dark-surface border border-dark-outline p-gutter-xl dark-card-shadow flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-lg">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-heading text-balance">
+              Ready to turn a vague message into a clear brief?
+            </h2>
+            <a href="#analyse" data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary-dark" class="inline-flex items-center justify-center rounded-md bg-dark-accent px-gutter-lg py-gutter-sm text-on-dark-accent transition-colors duration-state-change ease-state-change hover:bg-dark-accent-hover shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark-surface">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Try the analyser</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- DARK FOOTER -->
+    <footer class="bg-dark-bg text-on-dark-bg border-t border-dark-outline">
+      <div class="max-w-container-max mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#analyse" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Analyse</span>
+          </a>
+          <a href="#how-it-works" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">How it works</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+        </nav>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">
+          AI results are drafts for human review.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const items = document.querySelectorAll('.hero-preview-item');
+      const confirmedMark = document.getElementById('hero-quote-confirmed');
+      const unclearMark = document.getElementById('hero-quote-unclear');
+      const statusLabel = document.getElementById('hero-preview-status');
+
+      items.forEach(function (item) {
+        item.addEventListener('click', function () {
+          const target = item.getAttribute('data-hero-target');
+          confirmedMark.classList.remove('ring-2', 'ring-dark-status-confirmed');
+          unclearMark.classList.remove('ring-2', 'ring-dark-status-unclear');
+
+          if (target === 'confirmed') {
+            confirmedMark.classList.add('ring-2', 'ring-dark-status-confirmed');
+            statusLabel.textContent = 'Confirmed quote matched in source';
+          } else if (target === 'unclear') {
+            unclearMark.classList.add('ring-2', 'ring-dark-status-unclear');
+            statusLabel.textContent = 'Vague term flagged for follow-up';
+          } else {
+            statusLabel.textContent = 'Missing decision: not in source text';
+          }
+        });
+      });
+    })();
+  </script>
+
+</body></html>

@@ -1,0 +1,692 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analyse — Results State — BriefReady</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-teal': '#0F766E',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#115E59',
+        'primary-container': '#F0FDFA',
+        'on-primary-container': '#0F766E',
+        'background': '#F8FAFC',
+        'on-background': '#334155',
+        'surface': '#FFFFFF',
+        'on-surface': '#334155',
+        'on-surface-strong': '#0F172A',
+        'on-surface-muted': '#475569',
+        'surface-elevated': '#F0FDFA',
+        'on-surface-elevated': '#0F172A',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'dark-bg': '#0B1220',
+        'on-dark-bg': '#CBD5E1',
+        'dark-surface': '#131C31',
+        'on-dark-surface': '#CBD5E1',
+        'dark-heading': '#FFFFFF',
+        'dark-outline': '#1E293B',
+        'dark-accent': '#14B8A6',
+        'on-dark-accent': '#0B1220',
+        'dark-accent-hover': '#2DD4BF',
+        'footer-bg': '#0B1220',
+        'on-footer-bg': '#CBD5E1',
+        'status-confirmed': '#15803D',
+        'on-status-confirmed': '#FFFFFF',
+        'status-confirmed-surface': '#DCFCE7',
+        'on-status-confirmed-surface': '#15803D',
+        'status-unclear': '#B45309',
+        'on-status-unclear': '#FFFFFF',
+        'status-unclear-surface': '#FEF3C7',
+        'on-status-unclear-surface': '#B45309',
+        'status-missing': '#1D4ED8',
+        'on-status-missing': '#FFFFFF',
+        'status-missing-surface': '#DBEAFE',
+        'on-status-missing-surface': '#1D4ED8',
+        'dark-status-confirmed': '#4ADE80',
+        'dark-status-confirmed-surface': '#0A2E1F',
+        'dark-status-unclear': '#FBBF24',
+        'dark-status-unclear-surface': '#2D1F08',
+        'dark-status-missing': '#60A5FA',
+        'dark-status-missing-surface': '#0F2347',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section': '64px',
+        'page-margin': '24px',
+        'container-max': '1152px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.48px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.32px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .card-shadow {
+      box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+    }
+    .dark-card-shadow {
+      box-shadow: 0 18px 40px -12px rgba(2, 6, 23, 0.65), 0 0 0 1px rgba(30, 41, 59, 0.7);
+    }
+    .hero-glow {
+      background-image:
+        radial-gradient(ellipse 65% 70% at 22% 20%, rgba(20, 184, 166, 0.16), transparent 65%),
+        radial-gradient(ellipse 55% 60% at 78% 15%, rgba(99, 102, 241, 0.14), transparent 65%);
+    }
+  </style>
+</head>
+<body class="bg-dark-bg text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-dark-bg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- DARK STICKY NAVBAR -->
+    <header class="sticky top-0 z-30 bg-dark-bg border-b border-dark-outline">
+      <div class="max-w-container-max mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="inline-flex items-center font-display text-title-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent rounded-sm">
+          <span data-design-text-token="title-lg" class="text-dark-heading">Brief</span><span data-design-text-token="title-lg" class="text-dark-accent">Ready</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-xl">
+          <a href="#home" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#analyse" aria-current="page" class="font-label text-label-lg text-dark-accent transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Analyse</span>
+          </a>
+          <a href="#how-it-works" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">How it works</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 bg-dark-bg">
+      <!-- DARK HEADER + SLIM BANNER -->
+      <section class="bg-dark-bg hero-glow border-b border-dark-outline">
+        <div class="max-w-container-max mx-auto px-page-margin py-gutter-xl flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-heading">
+              Analyse a request
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-dark-bg">
+              See what&#39;s confirmed, unclear, or missing before you quote.
+            </p>
+          </div>
+
+          <div class="inline-flex items-center gap-gutter-sm rounded-xl border border-dark-outline bg-dark-surface px-gutter-lg py-gutter-sm shrink-0">
+            <span class="material-symbols-outlined text-dark-accent text-title-lg" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-heading">
+              AI results are drafts for human review.
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <div class="max-w-container-max mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+        <!-- TWO-COLUMN WORKSPACE (DARK INPUT + LIGHT ANALYSIS) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- LEFT COLUMN: Client request (dark sticky panel while results scroll) -->
+          <div class="lg:col-span-5 lg:sticky lg:top-24">
+            <article data-component-id="card-elevated-dark" data-component-type="card" data-component-variant="elevated-dark" class="rounded-2xl bg-dark-surface border border-dark-outline p-card-padding dark-card-shadow flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-md border-b border-dark-outline pb-gutter-md">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-heading">
+                  Client request
+                </h2>
+                <span data-design-text-token="label-sm" class="text-label-sm text-on-dark-bg tabular-nums">
+                  139 / 5,000
+                </span>
+              </header>
+
+              <div class="rounded-lg border border-dark-outline bg-dark-bg p-gutter-md min-h-48">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-heading">
+                  Hi, build a <mark class="rounded bg-dark-status-unclear-surface px-gutter-xs text-dark-status-unclear font-bold">modern website</mark> for my bakery. Make it simple and user-friendly. Need it ASAP. Include all necessary features. Logo is attached.
+                </p>
+              </div>
+
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">
+                Hover or focus a result to highlight its quote. Ctrl + Enter to analyse.
+              </p>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-dark-outline">
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary-dark" class="inline-flex items-center justify-center rounded-md bg-dark-surface border border-dark-outline px-gutter-md py-gutter-sm text-dark-heading transition-colors duration-state-change hover:border-dark-accent hover:text-dark-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Sample</span>
+                  </button>
+                  <button type="button" data-component-id="button-tertiary-dark" data-component-type="button" data-component-variant="tertiary-dark" class="inline-flex items-center justify-center rounded-md px-gutter-md py-gutter-sm text-on-dark-bg transition-colors duration-state-change hover:bg-dark-bg hover:text-dark-heading focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Clear</span>
+                  </button>
+                </div>
+
+                <button type="button" data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary-dark" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-dark-accent px-gutter-lg py-gutter-sm text-on-dark-accent transition-colors duration-state-change hover:bg-dark-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark-surface">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">auto_awesome</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Analyse</span>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- RIGHT COLUMN: Analysis Results + Questions + Draft brief + Deliverables checklist -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+            <article data-component-id="card-elevated-dark" data-component-type="card" data-component-variant="elevated-dark" class="rounded-2xl bg-dark-surface border border-dark-outline p-card-padding dark-card-shadow flex flex-col gap-gutter-lg">
+              <header class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-dark-outline pb-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-dark-heading">
+                    Analysis
+                  </h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">
+                    11 items extracted from the request and verified against the source text.
+                  </p>
+                </div>
+              </header>
+
+              <!-- PROMINENT SUMMARY COUNTS -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md" aria-label="Summary counts">
+                <div class="rounded-xl border border-dark-status-confirmed/30 bg-dark-status-confirmed-surface p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center gap-gutter-xs text-dark-status-confirmed">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                      <span data-design-text-token="label-sm" class="text-label-sm">Confirmed</span>
+                    </span>
+                    <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-status-confirmed tabular-nums">2</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-heading">
+                    Backed by exact client quotes
+                  </p>
+                </div>
+
+                <div class="rounded-xl border border-dark-status-unclear/30 bg-dark-status-unclear-surface p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center gap-gutter-xs text-dark-status-unclear">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">help</span>
+                      <span data-design-text-token="label-sm" class="text-label-sm">Unclear</span>
+                    </span>
+                    <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-status-unclear tabular-nums">4</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-heading">
+                    Vague terms needing follow-up
+                  </p>
+                </div>
+
+                <div class="rounded-xl border border-dark-status-missing/30 bg-dark-status-missing-surface p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="inline-flex items-center gap-gutter-xs text-dark-status-missing">
+                      <svg class="h-4 w-4 shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle>
+                      </svg>
+                      <span data-design-text-token="label-sm" class="text-label-sm">Missing</span>
+                    </span>
+                    <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-dark-status-missing tabular-nums">5</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-heading">
+                    Not mentioned anywhere yet
+                  </p>
+                </div>
+              </div>
+
+              <!-- FILTER TABS -->
+              <div role="tablist" aria-label="Filter requirements" class="flex flex-wrap items-center gap-gutter-sm border-b border-dark-outline pb-gutter-md">
+                <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-tab rounded-md bg-dark-bg border border-dark-accent/40 px-gutter-md py-gutter-xs font-label text-label-lg text-dark-accent">
+                  <span data-design-text-token="label-lg">All (11)</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" data-filter="confirmed" class="filter-tab rounded-md px-gutter-md py-gutter-xs font-label text-label-lg text-on-dark-bg hover:text-dark-heading">
+                  <span data-design-text-token="label-lg">Confirmed (2)</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" data-filter="unclear" class="filter-tab rounded-md px-gutter-md py-gutter-xs font-label text-label-lg text-on-dark-bg hover:text-dark-heading">
+                  <span data-design-text-token="label-lg">Unclear (4)</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" data-filter="missing" class="filter-tab rounded-md px-gutter-md py-gutter-xs font-label text-label-lg text-on-dark-bg hover:text-dark-heading">
+                  <span data-design-text-token="label-lg">Missing (5)</span>
+                </button>
+              </div>
+
+              <!-- DETAILED REQUIREMENT CARDS (SEMI-LIGHT CARDS INSIDE DARK ANALYSIS SHELL) -->
+              <div class="flex flex-col gap-gutter-md">
+                <!-- CONFIRMED 1 -->
+                <div data-status="confirmed" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-confirmed-surface px-gutter-sm py-gutter-xs text-status-confirmed">
+                        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Confirmed</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-muted">Verified project domain</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">Quote: &#34;website for my bakery&#34;</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Website for a bakery</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    The client explicitly states the business type and deliverable: a public website for a bakery. This sets the core industry context for copy, menu presentation, and photography.
+                  </p>
+                  <div class="rounded-lg border border-outline bg-background px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Brief note: Safe to lock into the project overview as a bakery business website.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- CONFIRMED 2 -->
+                <div data-status="confirmed" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-confirmed-surface px-gutter-sm py-gutter-xs text-status-confirmed">
+                        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Confirmed</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-muted">Verified brand asset</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">Quote: &#34;Logo is attached&#34;</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Client supplies the logo</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Logo creation does not need to be quoted as a separate design deliverable because the client already has an existing logo attached to the message.
+                  </p>
+                  <div class="rounded-lg border border-outline bg-background px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Brief note: Verify vector or high-resolution PNG files before starting visual styling.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- UNCLEAR 1 -->
+                <div data-status="unclear" tabindex="0" class="req-card rounded-xl border border-status-unclear/50 bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-unclear-surface px-gutter-sm py-gutter-xs text-status-unclear">
+                        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">help</span>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Unclear</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-status-unclear">No visual direction</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">Quote: &#34;modern website&#34;</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Modern design</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    &#34;Modern&#34; is subjective and can mean minimal editorial, warm artisan, or bold storefront. Starting design without concrete examples risks full layout rework.
+                  </p>
+                  <div class="rounded-lg border border-status-unclear/30 bg-status-unclear-surface/40 px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Question to ask: Which style or reference site matches what you have in mind?
+                    </p>
+                  </div>
+                </div>
+
+                <!-- UNCLEAR 2 -->
+                <div data-status="unclear" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-unclear-surface px-gutter-sm py-gutter-xs text-status-unclear">
+                        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">help</span>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Unclear</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-status-unclear">No measurable expectation</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">Quote: &#34;user-friendly&#34;</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">User-friendly</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Every team defines ease of use differently. You need to know which visitor journeys matter most—browsing the daily menu, finding store hours, or placing an order.
+                  </p>
+                  <div class="rounded-lg border border-status-unclear/30 bg-status-unclear-surface/40 px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Question to ask: Which user actions must be easy on desktop and mobile?
+                    </p>
+                  </div>
+                </div>
+
+                <!-- UNCLEAR 3 -->
+                <div data-status="unclear" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-unclear-surface px-gutter-sm py-gutter-xs text-status-unclear">
+                        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">help</span>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Unclear</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-status-unclear">No definite deadline</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">Quote: &#34;ASAP&#34;</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Fast delivery</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    &#34;ASAP&#34; cannot be scheduled or priced for rush turnaround. A 1-week launch requires a very different scope and fee than a 4-week build.
+                  </p>
+                  <div class="rounded-lg border border-status-unclear/30 bg-status-unclear-surface/40 px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Question to ask: What is the required launch date or event deadline?
+                    </p>
+                  </div>
+                </div>
+
+                <!-- UNCLEAR 4 -->
+                <div data-status="unclear" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-unclear-surface px-gutter-sm py-gutter-xs text-status-unclear">
+                        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">help</span>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Unclear</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-status-unclear">Scope undefined</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">Quote: &#34;all necessary features&#34;</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">All necessary features</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Open-ended feature requests are the leading cause of scope creep. A static menu and contact form takes days; custom cake ordering or delivery slots takes weeks.
+                  </p>
+                  <div class="rounded-lg border border-status-unclear/30 bg-status-unclear-surface/40 px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Question to ask: Which exact features do you need at launch (menu, map, contact form, ordering)?
+                    </p>
+                  </div>
+                </div>
+
+                <!-- MISSING 1 -->
+                <div data-status="missing" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-missing-surface px-gutter-sm py-gutter-xs text-status-missing">
+                        <svg class="h-4 w-4 shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle></svg>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Missing</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-status-missing">Commerce &amp; checkout</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Not mentioned anywhere</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Payment methods</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    The request does not say whether customers will pay online for pickup or delivery, or if the site is purely informational. Online payments add gateway setup, tax rules, and testing.
+                  </p>
+                  <div class="rounded-lg border border-status-missing/30 bg-status-missing-surface/40 px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Question to ask: Do customers need to pay online, or is this an informational site?
+                    </p>
+                  </div>
+                </div>
+
+                <!-- MISSING 2 -->
+                <div data-status="missing" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-missing-surface px-gutter-sm py-gutter-xs text-status-missing">
+                        <svg class="h-4 w-4 shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle></svg>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Missing</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-status-missing">Information architecture</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Not mentioned anywhere</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Number of pages</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    No page list or sitemap is given. You cannot estimate design and build hours without knowing if this is a single-page site or a multi-page site (Home, Menu, About, Catering, Contact).
+                  </p>
+                  <div class="rounded-lg border border-status-missing/30 bg-status-missing-surface/40 px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Question to ask: Which pages are needed beyond the home page?
+                    </p>
+                  </div>
+                </div>
+
+                <!-- MISSING 3 -->
+                <div data-status="missing" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-missing-surface px-gutter-sm py-gutter-xs text-status-missing">
+                        <svg class="h-4 w-4 shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle></svg>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Missing</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-status-missing">Content responsibility</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Not mentioned anywhere</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Who writes the content</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Only the logo is attached; there is no mention of menu text, item prices, bakery story, or product photos. Waiting on missing copy is a common launch blocker.
+                  </p>
+                  <div class="rounded-lg border border-status-missing/30 bg-status-missing-surface/40 px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Question to ask: Will you supply the menu copy and product photography, or should we include copywriting?
+                    </p>
+                  </div>
+                </div>
+
+                <!-- MISSING 4 -->
+                <div data-status="missing" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-missing-surface px-gutter-sm py-gutter-xs text-status-missing">
+                        <svg class="h-4 w-4 shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle></svg>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Missing</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-status-missing">Infrastructure</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Not mentioned anywhere</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Hosting and domain</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    It is unclear whether the bakery already owns a domain name and hosting plan, or expects you to register, configure DNS, and manage ongoing hosting.
+                  </p>
+                  <div class="rounded-lg border border-status-missing/30 bg-status-missing-surface/40 px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Question to ask: Do you already own a domain name and hosting account?
+                    </p>
+                  </div>
+                </div>
+
+                <!-- MISSING 5 -->
+                <div data-status="missing" tabindex="0" class="req-card rounded-xl border border-outline bg-surface p-gutter-md flex flex-col gap-gutter-sm hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-sm">
+                      <span class="inline-flex items-center gap-gutter-xs rounded-full bg-status-missing-surface px-gutter-sm py-gutter-xs text-status-missing">
+                        <svg class="h-4 w-4 shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2.5" stroke-linecap="round"></circle></svg>
+                        <span data-design-text-token="label-sm" class="text-label-sm">Missing</span>
+                      </span>
+                      <span data-design-text-token="label-sm" class="text-label-sm text-status-missing">Acceptance criteria</span>
+                    </div>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Not mentioned anywhere</span>
+                  </div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Definition of done</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                    Without agreed sign-off criteria and revision limits, &#34;finished&#34; stays open-ended after launch. Clarify revision rounds, browser support, and handover expectations.
+                  </p>
+                  <div class="rounded-lg border border-status-missing/30 bg-status-missing-surface/40 px-gutter-md py-gutter-sm">
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-strong">
+                      Question to ask: What sign-off criteria and revision rounds mark the launch complete?
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <header class="flex items-center justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-strong">Questions for the client</h2>
+                <button type="button" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline-strong bg-surface px-gutter-md py-gutter-xs text-on-surface-strong hover:border-primary hover:text-primary">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">content_copy</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Copy</span>
+                </button>
+              </header>
+              <ol class="list-decimal list-inside flex flex-col gap-gutter-sm font-body text-body-md text-on-surface">
+                <li>Which visual style or reference sites match what you mean by &#34;modern website&#34;?</li>
+                <li>Which user actions must be easiest for visitors?</li>
+                <li>What exact launch date do you need instead of &#34;ASAP&#34;?</li>
+                <li>Which specific features are required (menu, contact form, online ordering)?</li>
+                <li>Do customers need to pay online, and how many pages are needed?</li>
+                <li>Who writes the content, who handles hosting and domain, and what is the definition of done?</li>
+              </ol>
+            </article>
+
+            <article class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <header class="flex items-center justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-strong">Draft brief</h2>
+                <button type="button" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline-strong bg-surface px-gutter-md py-gutter-xs text-on-surface-strong hover:border-primary hover:text-primary">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">content_copy</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Copy</span>
+                </button>
+              </header>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="sr-only">Editable draft brief</span>
+                <textarea rows="6" class="w-full rounded-lg border border-outline-strong bg-background p-gutter-md font-body text-body-md text-on-surface-strong focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">Project: Website for a bakery
+Brand assets: Client supplies the logo
+Visual style: To be confirmed
+Pages &amp; features: To be confirmed
+Online payments: To be confirmed
+Content &amp; hosting: To be confirmed
+Target deadline: To be confirmed</textarea>
+              </label>
+            </article>
+
+            <article class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <header class="flex items-center justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-strong">Deliverables checklist</h2>
+                <button type="button" class="inline-flex items-center gap-gutter-xs rounded-md border border-outline-strong bg-surface px-gutter-md py-gutter-xs text-on-surface-strong hover:border-primary hover:text-primary">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">content_copy</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Copy</span>
+                </button>
+              </header>
+              <div class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-strong">
+                <label class="flex items-center gap-gutter-sm">
+                  <input type="checkbox" checked class="rounded border-outline-strong text-primary focus:ring-primary">
+                  <span>Verify attached bakery logo files</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm">
+                  <input type="checkbox" class="rounded border-outline-strong text-primary focus:ring-primary">
+                  <span>Confirm page count and required features</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm">
+                  <input type="checkbox" class="rounded border-outline-strong text-primary focus:ring-primary">
+                  <span>Clarify payment methods, content ownership, and hosting</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm">
+                  <input type="checkbox" class="rounded border-outline-strong text-primary focus:ring-primary">
+                  <span>Lock target delivery date and definition of done</span>
+                </label>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- DARK FOOTER -->
+    <footer class="bg-dark-bg text-on-dark-bg border-t border-dark-outline">
+      <div class="max-w-container-max mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#analyse" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Analyse</span>
+          </a>
+          <a href="#how-it-works" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">How it works</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+        </nav>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">
+          AI results are drafts for human review.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.filter-tab');
+      const cards = document.querySelectorAll('.req-card');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const filter = tab.getAttribute('data-filter');
+          tabs.forEach(function (t) {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'filter-tab rounded-md bg-dark-bg border border-dark-accent/40 px-gutter-md py-gutter-xs font-label text-label-lg text-dark-accent'
+              : 'filter-tab rounded-md px-gutter-md py-gutter-xs font-label text-label-lg text-on-dark-bg hover:text-dark-heading';
+          });
+          cards.forEach(function (card) {
+            if (filter === 'all' || card.getAttribute('data-status') === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+</body></html>

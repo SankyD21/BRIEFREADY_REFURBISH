@@ -1,0 +1,61 @@
+{
+  "runDate": "2026-12-14T11:29:40.179Z",
+  "overallAccuracy": 0,
+  "totalMatched": 0,
+  "totalExpected": 6,
+  "cases": [
+    {
+      "id": "T01",
+      "message": "We need a five-page website: Home, Menu, About, Gallery and Contact. Our logo is attached.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 6,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "five pages (Home, Menu, About, Gallery, Contact)",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "logo provided",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "who writes content",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "hosting/domain",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    }
+  ]
+}

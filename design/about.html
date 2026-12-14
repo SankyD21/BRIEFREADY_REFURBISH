@@ -1,0 +1,348 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — BriefReady</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-teal': '#0F766E',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#115E59',
+        'primary-container': '#F0FDFA',
+        'on-primary-container': '#0F766E',
+        'background': '#F8FAFC',
+        'on-background': '#334155',
+        'surface': '#FFFFFF',
+        'on-surface': '#334155',
+        'on-surface-strong': '#0F172A',
+        'on-surface-muted': '#475569',
+        'surface-elevated': '#F0FDFA',
+        'on-surface-elevated': '#0F172A',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'dark-bg': '#0B1220',
+        'on-dark-bg': '#CBD5E1',
+        'dark-surface': '#131C31',
+        'on-dark-surface': '#CBD5E1',
+        'dark-heading': '#FFFFFF',
+        'dark-outline': '#1E293B',
+        'dark-accent': '#14B8A6',
+        'on-dark-accent': '#0B1220',
+        'dark-accent-hover': '#2DD4BF',
+        'footer-bg': '#0B1220',
+        'on-footer-bg': '#CBD5E1',
+        'status-confirmed': '#15803D',
+        'on-status-confirmed': '#FFFFFF',
+        'status-confirmed-surface': '#DCFCE7',
+        'on-status-confirmed-surface': '#15803D',
+        'status-unclear': '#B45309',
+        'on-status-unclear': '#FFFFFF',
+        'status-unclear-surface': '#FEF3C7',
+        'on-status-unclear-surface': '#B45309',
+        'status-missing': '#1D4ED8',
+        'on-status-missing': '#FFFFFF',
+        'status-missing-surface': '#DBEAFE',
+        'on-status-missing-surface': '#1D4ED8',
+        'dark-status-confirmed': '#4ADE80',
+        'dark-status-confirmed-surface': '#0A2E1F',
+        'dark-status-unclear': '#FBBF24',
+        'dark-status-unclear-surface': '#2D1F08',
+        'dark-status-missing': '#60A5FA',
+        'dark-status-missing-surface': '#0F2347',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section': '64px',
+        'page-margin': '24px',
+        'container-max': '1152px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.48px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.32px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .hero-glow-dark {
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(20, 184, 166, 0.18), rgba(99, 102, 241, 0.12) 45%, transparent 78%);
+    }
+    .card-shadow {
+      box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+    }
+    .dark-card-shadow {
+      box-shadow: 0 12px 32px -10px rgba(2, 6, 23, 0.65);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- DARK STICKY NAVBAR -->
+    <header class="sticky top-0 z-30 bg-dark-bg border-b border-dark-outline">
+      <div class="max-w-container-max mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="inline-flex items-center font-display text-title-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent rounded-sm">
+          <span data-design-text-token="title-lg" class="text-dark-heading">Brief</span><span data-design-text-token="title-lg" class="text-dark-accent">Ready</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-xl">
+          <a href="#home" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#analyse" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Analyse</span>
+          </a>
+          <a href="#how-it-works" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">How it works</span>
+          </a>
+          <a href="#about" aria-current="page" class="font-label text-label-lg text-dark-accent transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="about" class="flex-1">
+      <!-- 1. DARK HERO -->
+      <section class="relative overflow-hidden bg-dark-bg">
+        <div class="pointer-events-none absolute inset-0 hero-glow-dark" aria-hidden="true"></div>
+        <div class="relative max-w-container-max mx-auto px-page-margin py-section flex flex-col items-start gap-gutter-md">
+          <span class="inline-flex items-center rounded-full border border-dark-outline bg-dark-surface px-gutter-md py-gutter-xs text-dark-accent">
+            <span data-design-text-token="label-sm" class="text-label-sm">ABOUT</span>
+          </span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-heading text-balance">
+            Built by a team of three
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-dark-bg max-w-prose text-pretty">
+            BriefReady is a student prototype exploring how AI can help freelancers and agencies ask the right questions before they quote.
+          </p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">
+            Team Square Root, Pimpri Chinchwad College of Engineering.
+          </p>
+        </div>
+      </section>
+
+      <!-- Smooth Dark-to-Light Gradient Transition -->
+      <div class="h-10 bg-gradient-to-b from-dark-bg to-background" aria-hidden="true"></div>
+
+      <!-- 2. TEAM (LIGHT area #F8FAFC) -->
+      <section class="bg-background">
+        <div class="max-w-container-max mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface-strong">
+            The team
+          </h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex items-center gap-gutter-md">
+                <div class="h-12 w-12 rounded-full bg-surface-elevated border border-primary/25 text-primary flex items-center justify-center shrink-0">
+                  <span data-design-text-token="title-md" class="font-title text-title-md">AD</span>
+                </div>
+                <div class="flex flex-col items-start gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-strong">Atharva Deshpande</h3>
+                  <span class="inline-flex items-center rounded-full bg-surface-elevated border border-primary/20 px-gutter-sm py-gutter-xs text-primary">
+                    <span data-design-text-token="label-sm" class="text-label-sm">AI/LLM developer</span>
+                  </span>
+                </div>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface pt-gutter-md border-t border-outline">
+                LLM integration, prompts and extraction, classification with phrases, vague-term detection, question generation.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex items-center gap-gutter-md">
+                <div class="h-12 w-12 rounded-full bg-surface-elevated border border-primary/25 text-primary flex items-center justify-center shrink-0">
+                  <span data-design-text-token="title-md" class="font-title text-title-md">AS</span>
+                </div>
+                <div class="flex flex-col items-start gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-strong">Ahmad Sarve</h3>
+                  <span class="inline-flex items-center rounded-full bg-surface-elevated border border-primary/20 px-gutter-sm py-gutter-xs text-primary">
+                    <span data-design-text-token="label-sm" class="text-label-sm">Backend, verification and testing</span>
+                  </span>
+                </div>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface pt-gutter-md border-t border-outline">
+                API routes, server-side key handling, schema validation, evidence verification, deployment.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex items-center gap-gutter-md">
+                <div class="h-12 w-12 rounded-full bg-surface-elevated border border-primary/25 text-primary flex items-center justify-center shrink-0">
+                  <span data-design-text-token="title-md" class="font-title text-title-md">SD</span>
+                </div>
+                <div class="flex flex-col items-start gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-strong">Sanskar Dhobe</h3>
+                  <span class="inline-flex items-center rounded-full bg-surface-elevated border border-primary/20 px-gutter-sm py-gutter-xs text-primary">
+                    <span data-design-text-token="label-sm" class="text-label-sm">Frontend and UI/UX</span>
+                  </span>
+                </div>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface pt-gutter-md border-t border-outline">
+                Next.js interface, colour-coded results, editable brief and checklist, accessibility, responsive layout.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. PRIVACY AND RESPONSIBLE AI + AI DISCLOSURE (LIGHT area #F8FAFC) -->
+      <section class="bg-background border-t border-outline">
+        <div class="max-w-container-max mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-7 h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface-strong">
+              Privacy and responsible AI
+            </h2>
+
+            <ul class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline font-body text-body-md text-on-surface">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-status-confirmed text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Only the text needed for analysis is processed.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-status-confirmed text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>No permanent storage of client messages in the MVP.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-status-confirmed text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>API keys stay server-side.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-status-confirmed text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>AI results are drafts for human review.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-status-confirmed text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>The system never contacts clients or approves requirements.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="lg:col-span-5 h-full rounded-2xl bg-surface-elevated border border-primary/20 p-card-padding card-shadow flex flex-col gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="flex items-center gap-gutter-sm border-b border-primary/20 pb-gutter-md">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">info</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface-strong">
+                AI disclosure
+              </h2>
+            </div>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">
+              AI tools were used to help build this prototype. The team reviewed and edited the content and takes responsibility for it.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Smooth Light-to-Dark Gradient Transition -->
+      <div class="h-10 bg-gradient-to-b from-background to-dark-bg" aria-hidden="true"></div>
+
+      <!-- 4. DARK FINAL CALL TO ACTION -->
+      <section class="bg-dark-bg">
+        <div class="max-w-container-max mx-auto px-page-margin py-section">
+          <div class="rounded-2xl bg-dark-surface border border-dark-outline p-gutter-xl dark-card-shadow flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-lg">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-heading">
+              Ready to test BriefReady on a real client request?
+            </h2>
+            <a href="#analyse" data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary-dark" class="inline-flex items-center justify-center rounded-md bg-dark-accent px-gutter-lg py-gutter-sm text-on-dark-accent transition-colors duration-state-change ease-state-change hover:bg-dark-accent-hover shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark-surface">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Try the analyser</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- DARK FOOTER -->
+    <footer class="bg-dark-bg text-on-dark-bg border-t border-dark-outline">
+      <div class="max-w-container-max mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#analyse" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Analyse</span>
+          </a>
+          <a href="#how-it-works" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">How it works</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+        </nav>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">
+          AI results are drafts for human review.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

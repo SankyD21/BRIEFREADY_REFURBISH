@@ -1,0 +1,197 @@
+[
+  {
+    "id": "T01",
+    "message": "We need a five-page website: Home, Menu, About, Gallery and Contact. Our logo is attached.",
+    "expected": [
+      { "topic": "five pages (Home, Menu, About, Gallery, Contact)", "keywords": ["five", "page", "home", "menu", "about", "gallery", "contact"], "status": "confirmed" },
+      { "topic": "logo provided", "keywords": ["logo"], "status": "confirmed" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "launch", "timeline"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "who writes content", "keywords": ["content", "copy", "text", "photo"], "status": "missing" },
+      { "topic": "hosting/domain", "keywords": ["hosting", "domain"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T02",
+    "message": "Build a modern website for my bakery.",
+    "expected": [
+      { "topic": "modern design", "keywords": ["modern", "design", "style"], "status": "unclear" },
+      { "topic": "number of pages", "keywords": ["page"], "status": "missing" },
+      { "topic": "features", "keywords": ["feature", "menu", "order", "contact"], "status": "missing" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "launch", "timeline"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "content", "keywords": ["content", "copy", "photo", "text"], "status": "missing" },
+      { "topic": "hosting/domain", "keywords": ["hosting", "domain"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T03",
+    "message": "Make it simple and user-friendly. Complete it ASAP.",
+    "expected": [
+      { "topic": "simple / user-friendly", "keywords": ["simple", "user-friendly", "ux", "usability"], "status": "unclear" },
+      { "topic": "ASAP deadline", "keywords": ["asap", "deadline", "timeline", "fast", "date"], "status": "unclear" },
+      { "topic": "pages", "keywords": ["page"], "status": "missing" },
+      { "topic": "features", "keywords": ["feature", "functionality"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "content", "keywords": ["content", "copy", "text"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T04",
+    "message": "We want a site where customers can book classes online. It must work on phones. We launch on 1 March 2027.",
+    "expected": [
+      { "topic": "online class booking", "keywords": ["book", "booking", "class"], "status": "confirmed" },
+      { "topic": "mobile-friendly", "keywords": ["phone", "mobile", "responsive"], "status": "confirmed" },
+      { "topic": "launch date 1 March 2027", "keywords": ["march", "2027", "launch", "deadline", "date"], "status": "confirmed" },
+      { "topic": "payment method", "keywords": ["payment", "pay", "checkout"], "status": "missing" },
+      { "topic": "pages", "keywords": ["page"], "status": "missing" },
+      { "topic": "content", "keywords": ["content", "copy", "photo"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T05",
+    "message": "Include all necessary features. Budget is flexible.",
+    "expected": [
+      { "topic": "all necessary features", "keywords": ["necessary", "feature"], "status": "unclear" },
+      { "topic": "flexible budget", "keywords": ["budget", "flexible"], "status": "unclear" },
+      { "topic": "specific features", "keywords": ["feature", "functionality"], "status": "missing" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "launch", "timeline"], "status": "missing" },
+      { "topic": "pages", "keywords": ["page"], "status": "missing" },
+      { "topic": "payments", "keywords": ["payment", "pay"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T06",
+    "message": "Hi, we are a dental clinic. Need a website with an appointment form and our address on a map. Use our blue and white brand colours. Budget is Rs 40,000.",
+    "expected": [
+      { "topic": "appointment form", "keywords": ["appointment", "form"], "status": "confirmed" },
+      { "topic": "address on a map", "keywords": ["address", "map"], "status": "confirmed" },
+      { "topic": "blue and white brand colours", "keywords": ["blue", "white", "colour", "color"], "status": "confirmed" },
+      { "topic": "budget Rs 40,000", "keywords": ["40,000", "40000", "budget", "rs"], "status": "confirmed" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "launch", "timeline"], "status": "missing" },
+      { "topic": "content writer", "keywords": ["content", "copy", "writer", "photo"], "status": "missing" },
+      { "topic": "hosting/domain", "keywords": ["hosting", "domain"], "status": "missing" },
+      { "topic": "number of pages", "keywords": ["page"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T07",
+    "message": "Can you make an online store? Customers should pay online. I'll send the products later.",
+    "expected": [
+      { "topic": "online store", "keywords": ["store", "shop", "ecommerce", "e-commerce"], "status": "confirmed" },
+      { "topic": "customers pay online", "keywords": ["pay", "payment", "online"], "status": "confirmed" },
+      { "topic": "products to be sent later (content timing)", "keywords": ["product", "later", "content"], "status": "unclear" },
+      { "topic": "payment methods", "keywords": ["payment", "method", "gateway", "stripe"], "status": "missing" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "launch", "timeline"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "delivery/shipping", "keywords": ["delivery", "shipping"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T08",
+    "message": "I want something like Airbnb but better, with a really nice design.",
+    "expected": [
+      { "topic": "like Airbnb but better", "keywords": ["airbnb", "better"], "status": "unclear" },
+      { "topic": "really nice design", "keywords": ["nice", "design"], "status": "unclear" },
+      { "topic": "features", "keywords": ["feature", "functionality"], "status": "missing" },
+      { "topic": "pages", "keywords": ["page"], "status": "missing" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "launch", "timeline"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "payments", "keywords": ["payment", "pay"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T09",
+    "message": "Landing page only, one page, English only. Our copy will be written by us. Need it by Friday 20 December.",
+    "expected": [
+      { "topic": "one landing page", "keywords": ["landing", "one page", "single page"], "status": "confirmed" },
+      { "topic": "English only", "keywords": ["english", "language"], "status": "confirmed" },
+      { "topic": "client writes copy", "keywords": ["copy", "written", "content"], "status": "confirmed" },
+      { "topic": "deadline Friday 20 December", "keywords": ["december", "friday", "20", "deadline"], "status": "confirmed" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "hosting/domain", "keywords": ["hosting", "domain"], "status": "missing" },
+      { "topic": "design direction", "keywords": ["design", "style", "brand", "colour", "color"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T10",
+    "message": "Need a portfolio site. Not sure how many pages yet. Something clean.",
+    "expected": [
+      { "topic": "portfolio site", "keywords": ["portfolio"], "status": "confirmed" },
+      { "topic": "number of pages not sure", "keywords": ["page", "not sure"], "status": "unclear" },
+      { "topic": "clean design", "keywords": ["clean", "design", "style"], "status": "unclear" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "launch", "timeline"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "content", "keywords": ["content", "copy", "photo"], "status": "missing" },
+      { "topic": "hosting", "keywords": ["hosting", "domain"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T11",
+    "message": "Add login for our members and a secure payment gateway. Make it fast and secure.",
+    "expected": [
+      { "topic": "member login", "keywords": ["login", "member", "auth"], "status": "confirmed" },
+      { "topic": "payment gateway", "keywords": ["payment", "gateway"], "status": "confirmed" },
+      { "topic": "fast", "keywords": ["fast", "performance", "speed"], "status": "unclear" },
+      { "topic": "secure", "keywords": ["secure", "security"], "status": "unclear" },
+      { "topic": "payment methods", "keywords": ["payment", "method", "provider"], "status": "missing" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "launch", "timeline"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "pages", "keywords": ["page"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T12",
+    "message": "We are a small NGO. We need a donation page and an events calendar. We have no budget yet but maybe next month. Please do it quickly.",
+    "expected": [
+      { "topic": "donation page", "keywords": ["donation", "donate"], "status": "confirmed" },
+      { "topic": "events calendar", "keywords": ["event", "calendar"], "status": "confirmed" },
+      { "topic": "budget not decided yet", "keywords": ["budget", "next month"], "status": "unclear" },
+      { "topic": "do it quickly (deadline)", "keywords": ["quickly", "fast", "deadline", "timeline"], "status": "unclear" },
+      { "topic": "payment methods", "keywords": ["payment", "method", "donation"], "status": "missing" },
+      { "topic": "content", "keywords": ["content", "copy", "photo"], "status": "missing" },
+      { "topic": "hosting/domain", "keywords": ["hosting", "domain"], "status": "missing" },
+      { "topic": "pages", "keywords": ["page"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T13",
+    "message": "Redesign our existing website at www.example-shop.com. Keep the same pages but make it more attractive and add a blog.",
+    "expected": [
+      { "topic": "redesign of existing site", "keywords": ["redesign", "existing", "example-shop"], "status": "confirmed" },
+      { "topic": "keep same pages", "keywords": ["same page", "keep"], "status": "confirmed" },
+      { "topic": "add a blog", "keywords": ["blog"], "status": "confirmed" },
+      { "topic": "more attractive", "keywords": ["attractive", "design"], "status": "unclear" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "launch", "timeline"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "who writes blog content", "keywords": ["blog", "content", "copy", "write"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T14",
+    "message": "Website for my restaurant. Menu, reservations, gallery. Should be responsive and look professional. Deadline is flexible.",
+    "expected": [
+      { "topic": "menu", "keywords": ["menu"], "status": "confirmed" },
+      { "topic": "reservations", "keywords": ["reservation", "booking"], "status": "confirmed" },
+      { "topic": "gallery", "keywords": ["gallery"], "status": "confirmed" },
+      { "topic": "responsive", "keywords": ["responsive", "mobile"], "status": "confirmed" },
+      { "topic": "look professional", "keywords": ["professional", "design", "look"], "status": "unclear" },
+      { "topic": "flexible deadline", "keywords": ["flexible", "deadline", "timeline"], "status": "unclear" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" },
+      { "topic": "content", "keywords": ["content", "copy", "photo"], "status": "missing" },
+      { "topic": "hosting/domain", "keywords": ["hosting", "domain"], "status": "missing" },
+      { "topic": "payments", "keywords": ["payment", "pay"], "status": "missing" }
+    ]
+  },
+  {
+    "id": "T15",
+    "message": "hi",
+    "expected": [
+      { "topic": "purpose", "keywords": ["purpose", "goal", "website", "project"], "status": "missing" },
+      { "topic": "pages", "keywords": ["page"], "status": "missing" },
+      { "topic": "deadline", "keywords": ["deadline", "date", "timeline"], "status": "missing" },
+      { "topic": "budget", "keywords": ["budget", "cost", "price"], "status": "missing" }
+    ]
+  }
+]

@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How it works — BriefReady</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-teal': '#0F766E',
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#115E59',
+        'primary-container': '#F0FDFA',
+        'on-primary-container': '#0F766E',
+        'background': '#F8FAFC',
+        'on-background': '#334155',
+        'surface': '#FFFFFF',
+        'on-surface': '#334155',
+        'on-surface-strong': '#0F172A',
+        'on-surface-muted': '#475569',
+        'surface-elevated': '#F0FDFA',
+        'on-surface-elevated': '#0F172A',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'dark-bg': '#0B1220',
+        'on-dark-bg': '#CBD5E1',
+        'dark-surface': '#131C31',
+        'on-dark-surface': '#CBD5E1',
+        'dark-heading': '#FFFFFF',
+        'dark-outline': '#1E293B',
+        'dark-accent': '#14B8A6',
+        'on-dark-accent': '#0B1220',
+        'dark-accent-hover': '#2DD4BF',
+        'footer-bg': '#0B1220',
+        'on-footer-bg': '#CBD5E1',
+        'status-confirmed': '#15803D',
+        'on-status-confirmed': '#FFFFFF',
+        'status-confirmed-surface': '#DCFCE7',
+        'on-status-confirmed-surface': '#15803D',
+        'status-unclear': '#B45309',
+        'on-status-unclear': '#FFFFFF',
+        'status-unclear-surface': '#FEF3C7',
+        'on-status-unclear-surface': '#B45309',
+        'status-missing': '#1D4ED8',
+        'on-status-missing': '#FFFFFF',
+        'status-missing-surface': '#DBEAFE',
+        'on-status-missing-surface': '#1D4ED8',
+        'dark-status-confirmed': '#4ADE80',
+        'dark-status-confirmed-surface': '#0A2E1F',
+        'dark-status-unclear': '#FBBF24',
+        'dark-status-unclear-surface': '#2D1F08',
+        'dark-status-missing': '#60A5FA',
+        'dark-status-missing-surface': '#0F2347',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section': '64px',
+        'page-margin': '24px',
+        'container-max': '1152px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.48px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.32px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.24px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .hero-glow-dark {
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(20, 184, 166, 0.18), rgba(99, 102, 241, 0.12) 45%, transparent 78%);
+    }
+    .card-shadow {
+      box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+    }
+    .dark-card-shadow {
+      box-shadow: 0 12px 32px -10px rgba(2, 6, 23, 0.65);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-background" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- DARK STICKY NAVBAR -->
+    <header class="sticky top-0 z-30 bg-dark-bg border-b border-dark-outline">
+      <div class="max-w-container-max mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="inline-flex items-center font-display text-title-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent rounded-sm">
+          <span data-design-text-token="title-lg" class="text-dark-heading">Brief</span><span data-design-text-token="title-lg" class="text-dark-accent">Ready</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-xl">
+          <a href="#home" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#analyse" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Analyse</span>
+          </a>
+          <a href="#how-it-works" aria-current="page" class="font-label text-label-lg text-dark-accent transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">How it works</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="how-it-works" class="flex-1">
+      <!-- 1. DARK HERO -->
+      <section class="relative overflow-hidden bg-dark-bg">
+        <div class="pointer-events-none absolute inset-0 hero-glow-dark" aria-hidden="true"></div>
+        <div class="relative max-w-container-max mx-auto px-page-margin py-section flex flex-col items-start gap-gutter-md">
+          <span class="inline-flex items-center rounded-full border border-dark-outline bg-dark-surface px-gutter-md py-gutter-xs text-dark-accent">
+            <span data-design-text-token="label-sm" class="text-label-sm">HOW IT WORKS</span>
+          </span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-heading text-balance">
+            From vague message to verified brief
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-dark-bg max-w-prose text-pretty">
+            BriefReady combines an AI model with plain code checks. The model proposes, the code verifies, and a person decides.
+          </p>
+        </div>
+      </section>
+
+      <!-- Smooth Dark-to-Light Gradient Transition -->
+      <div class="h-10 bg-gradient-to-b from-dark-bg to-background" aria-hidden="true"></div>
+
+      <!-- 2. WORKFLOW (LIGHT area #F8FAFC) -->
+      <section class="bg-background">
+        <div class="max-w-container-max mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface-strong">
+            The 5-step workflow
+          </h2>
+
+          <ol class="grid grid-cols-1 md:grid-cols-5 gap-gutter-md items-stretch">
+            <li class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-elevated border border-primary/25 font-label text-label-lg text-primary tabular-nums">1</span>
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">content_paste</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Paste request</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">The original client message goes in as-is.</p>
+            </li>
+
+            <li class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-elevated border border-primary/25 font-label text-label-lg text-primary tabular-nums">2</span>
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">manage_search</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">AI analysis</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">The model reads the request and extracts requirements.</p>
+            </li>
+
+            <li class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-elevated border border-primary/25 font-label text-label-lg text-primary tabular-nums">3</span>
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">category</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Classify requirements</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Each item is marked Confirmed, Unclear, or Missing.</p>
+            </li>
+
+            <li class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-elevated border border-primary/25 font-label text-label-lg text-primary tabular-nums">4</span>
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">format_quote</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Verify quotes</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Code checks every supporting phrase against the request.</p>
+            </li>
+
+            <li class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex flex-col gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface-elevated border border-primary/25 font-label text-label-lg text-primary tabular-nums">5</span>
+                <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">description</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-strong">Generate brief</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">A draft brief, questions, and checklist for review.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 3. VAGUE-TERM RISK DICTIONARY (LIGHT area #F8FAFC) -->
+      <section class="bg-background border-t border-outline">
+        <div class="max-w-container-max mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <div class="max-w-prose flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface-strong">
+              Vague-term risk dictionary
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              Common phrases that sound like requirements but cannot be built or priced without a follow-up question.
+            </p>
+          </div>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-2xl bg-surface border border-outline p-card-padding card-shadow overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline">
+                  <th scope="col" class="py-gutter-md pr-gutter-lg font-label text-label-lg text-on-surface-strong">Term</th>
+                  <th scope="col" class="py-gutter-md px-gutter-lg font-label text-label-lg text-on-surface-strong">Risk</th>
+                  <th scope="col" class="py-gutter-md pl-gutter-lg font-label text-label-lg text-on-surface-strong">Clarification needed</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline font-body text-body-md text-on-surface">
+                <tr>
+                  <td class="py-gutter-md pr-gutter-lg font-bold text-on-surface-strong">&#34;Modern design&#34;</td>
+                  <td class="py-gutter-md px-gutter-lg">No visual direction</td>
+                  <td class="py-gutter-md pl-gutter-lg">Which style or reference site?</td>
+                </tr>
+                <tr>
+                  <td class="py-gutter-md pr-gutter-lg font-bold text-on-surface-strong">&#34;User-friendly&#34;</td>
+                  <td class="py-gutter-md px-gutter-lg">No measurable expectation</td>
+                  <td class="py-gutter-md pl-gutter-lg">Which user actions must be easy?</td>
+                </tr>
+                <tr>
+                  <td class="py-gutter-md pr-gutter-lg font-bold text-on-surface-strong">&#34;ASAP&#34;</td>
+                  <td class="py-gutter-md px-gutter-lg">No definite deadline</td>
+                  <td class="py-gutter-md pl-gutter-lg">What is the required date?</td>
+                </tr>
+                <tr>
+                  <td class="py-gutter-md pr-gutter-lg font-bold text-on-surface-strong">&#34;All necessary features&#34;</td>
+                  <td class="py-gutter-md px-gutter-lg">Scope undefined</td>
+                  <td class="py-gutter-md pl-gutter-lg">Which exact features?</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. SIX SAFEGUARDS + KNOWN LIMITATION (LIGHT area #F8FAFC) -->
+      <section class="bg-background border-t border-outline">
+        <div class="max-w-container-max mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface-strong">
+            Six safeguards
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex items-start gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">visibility</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-strong">The original request stays visible next to every result.</p>
+            </article>
+
+            <article class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex items-start gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">format_quote</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-strong">Every Confirmed or Unclear item needs a supporting phrase from the request.</p>
+            </article>
+
+            <article class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex items-start gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">fact_check</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-strong">Code checks that the phrase actually exists in the request.</p>
+            </article>
+
+            <article class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex items-start gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">flag</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-strong">Unmatched items are downgraded and flagged for review.</p>
+            </article>
+
+            <article class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex items-start gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">rule</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-strong">Schema validation rejects malformed AI output.</p>
+            </article>
+
+            <article class="h-full rounded-2xl bg-surface border border-outline p-card-padding card-shadow flex items-start gap-gutter-md transition-transform duration-state-change hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">edit_note</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-strong">The user can always edit the results.</p>
+            </article>
+          </div>
+
+          <!-- Amber Known Limitation Callout -->
+          <div class="rounded-2xl bg-status-unclear-surface border border-status-unclear/30 p-card-padding flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-status-unclear text-headline-md shrink-0" aria-hidden="true">warning_amber</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-status-unclear">Known limitation</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-strong">
+                The quote check proves a phrase exists in the request, not that the classification is correct. A real quote can still be placed in the wrong level, which is why every result stays a draft for human review.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Smooth Light-to-Dark Gradient Transition -->
+      <div class="h-10 bg-gradient-to-b from-background to-dark-bg" aria-hidden="true"></div>
+
+      <!-- 5. DARK FINAL CALL TO ACTION -->
+      <section class="bg-dark-bg">
+        <div class="max-w-container-max mx-auto px-page-margin py-section">
+          <div class="rounded-2xl bg-dark-surface border border-dark-outline p-gutter-xl dark-card-shadow flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-lg">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-heading">
+              Ready to verify your next client request?
+            </h2>
+            <a href="#analyse" data-component-id="button-primary-dark" data-component-type="button" data-component-variant="primary-dark" class="inline-flex items-center justify-center rounded-md bg-dark-accent px-gutter-lg py-gutter-sm text-on-dark-accent transition-colors duration-state-change ease-state-change hover:bg-dark-accent-hover shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent focus-visible:ring-offset-2 focus-visible:ring-offset-dark-surface">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Try the analyser</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- DARK FOOTER -->
+    <footer class="bg-dark-bg text-on-dark-bg border-t border-dark-outline">
+      <div class="max-w-container-max mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#analyse" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Analyse</span>
+          </a>
+          <a href="#how-it-works" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">How it works</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-on-dark-bg hover:text-dark-heading transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+        </nav>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-dark-bg">
+          AI results are drafts for human review.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

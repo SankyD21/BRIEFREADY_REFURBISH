@@ -1,0 +1,908 @@
+{
+  "runDate": "2026-12-14T17:05:03.335Z",
+  "overallAccuracy": 0,
+  "totalMatched": 0,
+  "totalExpected": 105,
+  "cases": [
+    {
+      "id": "T01",
+      "message": "We need a five-page website: Home, Menu, About, Gallery and Contact. Our logo is attached.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 6,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "five pages (Home, Menu, About, Gallery, Contact)",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "logo provided",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "who writes content",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "hosting/domain",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T02",
+      "message": "Build a modern website for my bakery.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 7,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "modern design",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "number of pages",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "features",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "content",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "hosting/domain",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T03",
+      "message": "Make it simple and user-friendly. Complete it ASAP.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 6,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "simple / user-friendly",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "ASAP deadline",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "pages",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "features",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "content",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T04",
+      "message": "We want a site where customers can book classes online. It must work on phones. We launch on 1 March 2027.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 7,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "online class booking",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "mobile-friendly",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "launch date 1 March 2027",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "payment method",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "pages",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "content",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T05",
+      "message": "Include all necessary features. Budget is flexible.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 6,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "all necessary features",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "flexible budget",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "specific features",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "pages",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "payments",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T06",
+      "message": "Hi, we are a dental clinic. Need a website with an appointment form and our address on a map. Use our blue and white brand colours. Budget is Rs 40,000.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 8,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "appointment form",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "address on a map",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "blue and white brand colours",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget Rs 40,000",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "content writer",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "hosting/domain",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "number of pages",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T07",
+      "message": "Can you make an online store? Customers should pay online. I'll send the products later.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 7,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "online store",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "customers pay online",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "products to be sent later (content timing)",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "payment methods",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "delivery/shipping",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T08",
+      "message": "I want something like Airbnb but better, with a really nice design.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 7,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "like Airbnb but better",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "really nice design",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "features",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "pages",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "payments",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T09",
+      "message": "Landing page only, one page, English only. Our copy will be written by us. Need it by Friday 20 December.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 7,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "one landing page",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "English only",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "client writes copy",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline Friday 20 December",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "hosting/domain",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "design direction",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T10",
+      "message": "Need a portfolio site. Not sure how many pages yet. Something clean.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 7,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "portfolio site",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "number of pages not sure",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "clean design",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "content",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "hosting",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T11",
+      "message": "Add login for our members and a secure payment gateway. Make it fast and secure.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 8,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "member login",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "payment gateway",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "fast",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "secure",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "payment methods",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "pages",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T12",
+      "message": "We are a small NGO. We need a donation page and an events calendar. We have no budget yet but maybe next month. Please do it quickly.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 8,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "donation page",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "events calendar",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget not decided yet",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "do it quickly (deadline)",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "payment methods",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "content",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "hosting/domain",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "pages",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T13",
+      "message": "Redesign our existing website at www.example-shop.com. Keep the same pages but make it more attractive and add a blog.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 7,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "redesign of existing site",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "keep same pages",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "add a blog",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "more attractive",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "who writes blog content",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T14",
+      "message": "Website for my restaurant. Menu, reservations, gallery. Should be responsive and look professional. Deadline is flexible.",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 10,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "menu",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "reservations",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "gallery",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "responsive",
+          "expectedStatus": "confirmed",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "look professional",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "flexible deadline",
+          "expectedStatus": "unclear",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "content",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "hosting/domain",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "payments",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    },
+    {
+      "id": "T15",
+      "message": "hi",
+      "error": "Connection error.",
+      "matchedCount": 0,
+      "expectedCount": 4,
+      "accuracy": 0,
+      "items": [
+        {
+          "topic": "purpose",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "pages",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "deadline",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        },
+        {
+          "topic": "budget",
+          "expectedStatus": "missing",
+          "actualStatus": null,
+          "actualLabel": null,
+          "matched": false
+        }
+      ],
+      "extraItems": []
+    }
+  ]
+}
