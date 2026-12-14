@@ -6,7 +6,7 @@ BriefReady is an AI-powered brief analysis platform that helps freelancers and s
 
 The goal is simple: **less confusion, better planning, and more clarity before execution.**
 
-**Live demo:** [Vercel URL]
+**Live demo:** https://brief-ready-squareroot.vercel.app
 **Team:** Square Root, Pimpri Chinchwad College of Engineering
 
 ---
